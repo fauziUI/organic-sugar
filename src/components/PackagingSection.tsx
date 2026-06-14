@@ -2,7 +2,10 @@ import Image from "next/image";
 
 export default function PackagingSection() {
   return (
-    <section className="bg-white py-24">
+    <section 
+      id="packaging"
+      className="bg-white py-24"
+    >
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         {/* Header */}
         <div className="mb-16 text-center">

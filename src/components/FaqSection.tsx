@@ -36,7 +36,10 @@ export default function FaqSection() {
     useState<number | null>(0);
 
   return (
-    <section className="bg-white py-24">
+    <section 
+      id="faq"
+      className="bg-white py-24"
+    >
       <div className="mx-auto max-w-5xl px-6">
         <div className="text-center">
           <span className="text-sm font-semibold uppercase tracking-[4px] text-amber-600">

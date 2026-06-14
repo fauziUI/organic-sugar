@@ -1,7 +1,5 @@
 import Image from "next/image";
 
-// Import image langsung
-import specificationImage from "/coconut_sugar_spec1.webp";
 
 const specifications = [
   {
@@ -40,7 +38,10 @@ const specifications = [
 
 export default function ProductSpecificationSection() {
   return (
-    <section className="bg-white py-24">
+    <section 
+      id="spec"
+      className="bg-white py-24"
+    >
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         {/* Header */}
         <div className="text-center">

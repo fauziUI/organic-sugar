@@ -38,13 +38,6 @@ export default function Navbar() {
         {/* Menu */}
         <nav className="hidden items-center gap-8 md:flex">
           <Link
-            href="#about"
-            className="text-white/90 transition hover:text-amber-300"
-          >
-            About
-          </Link>
-
-          <Link
             href="#products"
             className="text-white/90 transition hover:text-amber-300"
           >
@@ -52,10 +45,31 @@ export default function Navbar() {
           </Link>
 
           <Link
+            href="#packaging"
+            className="text-white/90 transition hover:text-amber-300"
+          >
+            Packaging
+          </Link>
+
+          <Link
             href="#why-us"
             className="text-white/90 transition hover:text-amber-300"
           >
             Why Us
+          </Link>
+
+          <Link
+            href="#spec"
+            className="text-white/90 transition hover:text-amber-300"
+          >
+            Spesification
+          </Link>
+
+          <Link
+            href="#faq"
+            className="text-white/90 transition hover:text-amber-300"
+          >
+            FAQ
           </Link>
 
           <Link
